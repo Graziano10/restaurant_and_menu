@@ -273,23 +273,33 @@ function resetForm() {
             </div>
 
             <!-- Map placeholder -->
-            <div class="border-t border-cream-dark pt-8">
-              <h3 class="font-serif text-dark text-xl mb-4">Come Raggiungerci</h3>
-              <div class="aspect-[4/3] bg-cream-dark overflow-hidden relative">
-                <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 text-center p-6">
-                  <svg class="w-10 h-10 text-gold/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
-                  </svg>
-                  <p class="font-display italic text-charcoal/40 text-sm">
-                    Via della Vigna Nuova, 87<br />50123 Firenze
-                  </p>
-                  <p class="font-sans text-[11px] text-charcoal/30 mt-1">
-                    A 5 min a piedi da Santa Maria Novella<br />
-                    Parcheggio: Oltrarno (500m)
-                  </p>
-                </div>
-              </div>
-            </div>
+          <div class="border-t border-cream-dark pt-8">
+  <h3 class="font-serif text-dark text-xl mb-4">Come Raggiungerci</h3>
+
+  <div class="aspect-[4/3] bg-cream-dark overflow-hidden relative">
+    
+    <!-- MAPPA -->
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2881.0887246168495!2d11.24604267586605!3d43.77101704480333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a56aba437652b%3A0xde96e60db54a72e2!2sVia%20della%20Vigna%20Nuova%2C%2087%2C%2050123%20Firenze%20FI!5e0!3m2!1sit!2sit!4v1774966888399!5m2!1sit!2sit"
+      class="absolute inset-0 w-full h-full border-0"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+  </div>
+
+  <!-- TESTO SOTTO (opzionale, meglio fuori dalla mappa) -->
+  <div class="mt-4 text-center">
+    <p class="font-display italic text-charcoal/60 text-sm">
+      Via della Vigna Nuova, 87<br />50123 Firenze
+    </p>
+    <p class="font-sans text-[11px] text-charcoal/40 mt-1">
+      A 5 min a piedi da Santa Maria Novella<br />
+      Parcheggio: Oltrarno (500m)
+    </p>
+  </div>
+
+</div>
           </div>
         </div>
       </div>

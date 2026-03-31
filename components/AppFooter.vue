@@ -116,6 +116,17 @@ const socials = [
       </div>
     </div>
 
+    <!-- Disclaimer -->
+    <div class="border-t border-cream/5">
+      <div class="container mx-auto px-6 lg:px-12 py-5">
+        <p class="font-sans text-[11px] text-cream/25 text-center leading-relaxed max-w-2xl mx-auto">
+          <span class="text-cream/40 font-medium tracking-wide uppercase text-[10px]">Sito Dimostrativo</span><br />
+          Ristorante Belvedere è un progetto fittizio creato esclusivamente a scopo illustrativo e di portfolio.
+          Nomi, indirizzi, contatti e contenuti presenti in questo sito sono inventati e non corrispondono ad alcuna realtà esistente.
+        </p>
+      </div>
+    </div>
+
     <!-- Bottom bar -->
     <div class="border-t border-cream/5">
       <div class="container mx-auto px-6 lg:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
